@@ -1,0 +1,162 @@
+/* 
+---------------------------------------------
+admin dashboard
+--------------------------------------------- 
+*/
+
+.admin-dashboard {
+    padding: 24px 12px;
+}
+
+.greeting-card {
+    background: linear-gradient(90deg, #ffffff, #f8f9fb);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.greeting-card h2 {
+    margin: 0 0 6px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.greeting-card p {
+    margin: 0;
+    color: #6b7280;
+}
+
+.dashboard-grid {
+    margin-top: 18px;
+}
+
+.stat-card {
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.04);
+}
+
+.stat-card .title {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.stat-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.stat-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.stat-box {
+    flex: 1;
+    border-radius: 10px;
+    padding: 12px;
+    color: #fff;
+    text-align: center;
+}
+
+.stat-box small {
+    display: block;
+    font-size: 12px;
+    opacity: .9;
+    margin-top: 6px;
+}
+
+/* color variants */
+.bg-primary-orange {
+    background: linear-gradient(180deg, hsl(14, 100%, 55%) 0%, #c03d15 100%);
+}
+
+.bg-purple {
+    background: linear-gradient(180deg, #212741 0%, #384679 100%);
+}
+
+/* responsive tweaks */
+@media (max-width:767px) {
+    .stat-row {
+        flex-direction: column;
+    }
+}
+
+/* 
+---------------------------------------------
+job post radio buttons
+--------------------------------------------- 
+*/
+input.radio-input {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.radio-wrapper input {
+    margin-bottom: 0px;
+    cursor: pointer;
+}
+
+
+/* 
+---------------------------------------------
+applicant table styles
+--------------------------------------------- 
+*/
+
+.table-custom {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.table-custom thead {
+    background: linear-gradient(90deg, #212741, #384679);
+    color: #fff;
+}
+
+.table-custom th,
+.table-custom td {
+    vertical-align: middle;
+    padding: 12px 15px;
+}
+
+.badge-status {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #fff;
+    display: inline-block;
+}
+
+.badge-pending {
+    background: #f0ad4e;
+}
+
+.badge-accepted {
+    background: #28a745;
+}
+
+.badge-rejected {
+    background: #dc3545;
+}
+
+.action-btns .btn {
+    margin-right: 6px;
+}
+
+@media (max-width:576px) {
+
+    .table-custom th:nth-child(5),
+    .table-custom td:nth-child(5) {
+        display: none;
+    }
+
+    /* hide Job title on very small screens */
+}
